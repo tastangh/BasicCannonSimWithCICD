@@ -1,0 +1,8 @@
+build/
+*.o
+cannon
+test
+test_cannon
+.vscode/
+.idea/
+.DS_Store
